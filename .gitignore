@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# 模型权重文件 (太大，不适合 GitHub)
+*.pt
+
+# YOLO 训练输出
+runs/
+
+# 数据和图片
+data/
+
+# 备份文件
+备份/
+
+# IDE
+.vscode/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 系统文件
+.DS_Store
+Thumbs.db
