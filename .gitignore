@@ -6,9 +6,12 @@ __pycache__/
 
 # 模型权重文件 (太大，不适合 GitHub)
 *.pt
+!runs/segment/train-4/weights/*.pt
 
 # YOLO 训练输出
 runs/
+!runs/segment/train-4/
+!runs/segment/train-4/**
 
 # 数据和图片
 data/
